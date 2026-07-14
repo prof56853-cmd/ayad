@@ -1,0 +1,52 @@
+{
+  "entities": {
+    "Material": {
+      "title": "Material",
+      "description": "A material or product item including name, code, points, price, and image",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier of the material"
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the material"
+        },
+        "code": {
+          "type": "string",
+          "description": "Code of the material"
+        },
+        "points": {
+          "type": "number",
+          "description": "Points value of the material"
+        },
+        "price": {
+          "type": "number",
+          "description": "Price in Iraqi Dinar (IQD)"
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of the material image"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp"
+        }
+      },
+      "required": [
+        "name",
+        "code",
+        "points",
+        "price"
+      ]
+    }
+  },
+  "firestore": {
+    "/materials/{materialId}": {
+      "schema": "Material",
+      "description": "Collection of materials"
+    }
+  }
+}

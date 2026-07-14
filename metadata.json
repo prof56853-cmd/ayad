@@ -1,0 +1,6 @@
+{
+  "name": "إدارة المواد والأسعار",
+  "description": "نظام ذكي وبسيط لإدارة المواد، الأكواد، النقاط، والأسعار بالدينار العراقي مع دعم الصور وقاعدة بيانات سحابية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
